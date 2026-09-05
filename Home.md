@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="../raw/refs/heads/main/Andys-Loaded-Compass-Hero-16x9-FINAL.png" alt="Andy's Loaded Compass — one compass bound to multiple lodestones" width="100%">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Loaded-Compass/main/Andys-Loaded-Compass-Hero-16x9-FINAL.png" alt="Andy's Loaded Compass — one compass bound to multiple lodestones" width="100%">
 </p>
 
 # Andy's Loaded Compass
 
-**Version 0.10.3** for Minecraft Bedrock Edition 1.26.30 and newer.
+**Version 0.10.4** for Minecraft Bedrock Edition 1.26.30 and newer.
 
 The Loaded Compass remembers every lodestone you bind instead of only the last one. Name your places, choose the one you want from your personal list, and let the needle guide you there.
 

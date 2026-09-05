@@ -41,3 +41,7 @@ If a bound lodestone is broken, its entry is removed from your list and you are 
 Locations are stored on your player, not on the compass item. Dying, losing the compass, or crafting a replacement does not remove them. In multiplayer, each player sees and controls only their own list.
 
 There are no world settings or operator controls to configure.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Loaded-Compass/main/Andys-Loaded-Compass-Location-List.png" alt="The saved location list" width="70%">
+</p>

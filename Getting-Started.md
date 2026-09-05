@@ -54,3 +54,11 @@ The recipe uses four lodestones, four redstone dust, and one vanilla compass. Th
 The needle immediately starts pointing at the lodestone. Repeat those steps for every place you want to save.
 
 Next: [choose a destination and manage your locations](Features-and-Configuration).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Loaded-Compass/main/Andys-Loaded-Compass-Location-List.png" alt="The saved location list" width="70%">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Loaded-Compass/main/Andys-Loaded-Compass-Recipe.png" alt="Crafting recipe" width="70%">
+</p>
